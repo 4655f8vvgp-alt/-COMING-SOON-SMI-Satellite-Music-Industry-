@@ -6,8 +6,9 @@ const config: CapacitorConfig = {
   webDir: 'www',
   bundledWebRuntime: false,
   ios: {
-    contentInset: 'automatic',
-    preferredContentMode: 'mobile'
+    deploymentTarget: '15.0',
+  contentInset: 'automatic',
+  preferredContentMode: 'mobile'
   }
 };
 
