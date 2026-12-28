@@ -1,0 +1,19 @@
+{
+  "name": "satellite-music-industry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SATELLITE Music Industry Simulator - iOS wrapper project",
+  "scripts": {
+    "build": "echo \"Static web app: files are in www/\"",
+    "cap:sync": "npx cap sync ios",
+    "cap:open": "npx cap open ios",
+    "ios:add": "npx cap add ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "@capacitor/ios": "^7.4.3"
+  }
+}
