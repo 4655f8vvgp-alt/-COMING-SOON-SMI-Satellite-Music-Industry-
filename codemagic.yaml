@@ -37,6 +37,10 @@ workflows:
       - name: Sync Capacitor
         script: |
           npx cap sync ios
+- name: Set iOS deployment target
+  script: |
+    sed -i '' 's/IPHONEOS_DEPLOYMENT_TARGET = 14.0/IPHONEOS_DEPLOYMENT_TARGET = 15.0/g' ios/App/App.xcodeproj/project.pbxproj
+    sed -i '' 's/IPHONEOS_DEPLOYMENT_TARGET = 14.0/IPHONEOS_DEPLOYMENT_TARGET = 15.0/g' ios/App/Pods/Pods.xcodeproj/project.pbxproj
 
       - name: Configure iOS signing
         script: |
