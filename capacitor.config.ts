@@ -1,7 +1,7 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'com.satellite.musicindustry',
+  appId: 'net.coconut9237.lotus277',
   appName: 'SATELLITE',
   webDir: 'www',
   bundledWebRuntime: false,
