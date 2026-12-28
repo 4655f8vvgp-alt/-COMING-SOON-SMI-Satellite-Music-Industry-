@@ -40,7 +40,7 @@ workflows:
 
       - name: Configure iOS signing
         script: |
-          xcode-project use-profiles --workspace "$XCODE_WORKSPACE"
+          xcode-project use-profiles
 
       - name: Build SATELLITE IPA
         script: |
